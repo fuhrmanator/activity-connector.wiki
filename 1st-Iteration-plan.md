@@ -1,4 +1,4 @@
-# [Plan d'itération](#commentPlanifier "Comment planifier?")
+# Plan d'itération 1
 
 ## Étapes jalons
 
@@ -99,15 +99,3 @@ La solution a répondu à tous les critères, mais attention: il faut rajouter d
 > Documentez d'autres domaines qui ont été évalués, tels que la finance, ou type de programme, ainsi que la rétroaction des intervenants qui n'a pas été saisie ailleurs *(exemple)*
 
 Nous devons trouver un autre moyen de faire les commits (peut-être avec des branches et PR), car il y avait trop de merges difficiles de la documentation.
-
----
-
-<a name="commentPlanifier">Comment planifier une itération selon le
-    processus unifié :</a>
-    <https://docs.google.com/a/etsmtl.net/document/d/1xeCCdR4-sTznTPaSKYIl4l_bQi-gE5stPWSA5VArRlY/edit?usp=sharing>
-
-<a name="commentEstimer">Comment estimer la taille :</a>
-    <https://docs.google.com/a/etsmtl.net/document/d/1bDy0chpWQbK9bZ82zdsBweuAgNYni3T2k79xihr6CuU/edit?usp=sharing>
-
-
-#[Retour au Readme](../README.md)

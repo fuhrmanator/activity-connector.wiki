@@ -1,27 +1,5 @@
 # [Plan d'itération](#commentPlanifier "Comment planifier?")
 
-## Grille de correction
-
-> Supprimer les textes explicatifs du gabarit
-
-| Critère d'évaluation                                        | Pondération | Note  |
-| ----------------------------------------------------------- | :---------: | :---: |
-| Étapes jalons                                               | 5           |       |
-| Objectifs clés                                              | 5           |       |
-| Affectation des éléments de travail                         | 5           |       |
-| Problèmes                                                   | 5           |       |
-| Critères d'évaluation                                       | 5           |       |
-| Évaluation de l'itération précédente (sauf à l'itération 1) | 5           |       |
-| **Total**                                                   | 30          |       |
-
-| Déductions                                                  | Pondération | Note  |
-| ----------------------------------------------------------- | :---------: | :---: |
-| Mauvaise qualité du français: <br>quelques fautes (-1), <br>beaucoup de fautes (-3), <br>énormément de fautes (-5) | -5 | |
-| Mauvaise présentation du rapport                            | -3          |       |
-| **Total**                                                   | -8          |       |
-
-### Total global : XX%
-
 ## Étapes jalons
 
 > Dates clés montrant les délais, comme date de début et de fin; étapes intermédiaires; points de synchronisation avec d'autres équipes; démonstrations; et ainsi de suite pour l'itération.
